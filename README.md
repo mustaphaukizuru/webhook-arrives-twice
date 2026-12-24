@@ -30,7 +30,7 @@ An agent wrote a job that emails buyers some days after a purchase, and a test f
 1. **Decide first.** I write down the behavior and the limits. In my store that means 34 decision records and a file of rules that every agent reads.
 2. **Give each agent its own space.** Every task has its own branch and working copy, so several agents can build at once without overwriting each other. Claude Code writes most of the code: leaving out merges, it is a co-author on 96% of the commits in my store.
 3. **Review with a different agent.** The reviewer gets the code and the goal, not the author's explanation, and is asked to prove it wrong. On this example it found two bugs: a repeat that was told "done" while the first attempt was still running, and a receipt for an order that did not exist.
-4. **Let the checks decide.** Since November, nothing merges into my store until the tests pass. On December 24, 2026 that was 5,237 backend and 2,057 front-end tests in one run.
+4. **Let the checks decide.** Since early November, every code change has passed the tests before it was merged into my store. On December 24, 2026 that was 5,237 backend and 2,057 front-end tests in one run.
 5. **Turn each failure into a rule.** The short [`CLAUDE.md`](CLAUDE.md) here is made of rules like that.
 
 I built this example with Claude Code too.
