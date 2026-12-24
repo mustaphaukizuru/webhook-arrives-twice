@@ -1,0 +1,10 @@
+{
+  "name": "webhook-arrives-twice",
+  "version": "1.0.0",
+  "description": "A payment webhook that arrives twice: the defect, the test that shows it and the fix.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test" }
+}
